@@ -1,0 +1,165 @@
+# ══════════════════════════════════════════════════════════
+#  GuruAI — .gitignore
+# ══════════════════════════════════════════════════════════
+
+# ── Python bytecode & cache ─────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.so
+
+# ── Virtual environments ─────────────────────────────────────
+# .venv is visible in your project screenshot — must be ignored
+.venv/
+venv/
+env/
+ENV/
+.env/
+# Windows-specific venv folders
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
+share/
+
+# ── Environment variables & secrets ─────────────────────────
+# These MUST never be committed — they can contain API keys
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+*.secret
+secrets.toml
+
+# ── GuruAI runtime data (auto-generated, never commit) ───────
+data/guruai.db
+data/uploads/
+data/exports/
+
+# Keep the empty placeholder files tracked by Git
+!data/.gitkeep
+!data/uploads/.gitkeep
+!data/exports/.gitkeep
+
+# ── Uploaded user files (can be large / private) ─────────────
+*.pdf
+*.docx
+*.xlsx
+*.csv
+
+# ── Streamlit config ─────────────────────────────────────────
+.streamlit/secrets.toml
+# Keep the rest of .streamlit tracked (config.toml is fine)
+!.streamlit/config.toml
+
+# ── VSCode ───────────────────────────────────────────────────
+# From screenshot: .vscode folder is visible
+# Ignore personal settings but keep shared editor config
+.vscode/settings.json
+.vscode/launch.json
+.vscode/tasks.json
+.vscode/*.code-workspace
+# Allow shared extensions recommendations
+!.vscode/extensions.json
+
+# ── JetBrains IDEs (PyCharm etc.) ────────────────────────────
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ── Vim / Emacs swap files ───────────────────────────────────
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+
+# ── Jupyter Notebooks ────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Build & packaging ────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+site/
+
+# ── Testing & coverage ───────────────────────────────────────
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ── Type checking ────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+*.log.*
+logs/
+log/
+
+# ── OS generated files ───────────────────────────────────────
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ── Ollama (local model files — huge, never commit) ──────────
+*.gguf
+*.bin
+*.ggml
+models/
+ollama/
+
+# ── Large media files ────────────────────────────────────────
+*.mp4
+*.mp3
+*.mov
+*.avi
+*.mkv
+*.wav
+*.flac
+
+# ── Temporary files ──────────────────────────────────────────
+*.tmp
+*.temp
+tmp/
+temp/
